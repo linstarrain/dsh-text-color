@@ -1,7 +1,7 @@
 {
   "name": "dsh-text-color",
-  "version": "0.1.0",
-  "description": "dsh-text-color：DSH 字体颜色插件 —— 整套界面文字任意调色、自动反色、彩虹 / 极光 / 霓虹动态字色，以及轻阴影 / 描边保底。",
+  "version": "0.1.1",
+  "description": "dsh-text-color：DSH 字体颜色插件 —— 整套界面文字任意调色、自动反色、彩虹 / 极光 / 霓虹动态字色，以及轻阴影 / 描边保底；设置页保持默认可读配色。",
   "license": "MIT",
   "keywords": [
     "dsh",
