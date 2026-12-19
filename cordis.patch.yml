@@ -1,0 +1,4 @@
+# dsh-text-color：DSH 文字颜色（字体 / 动态 / 描边）
+- insert:
+    - id: dsh-text-color
+      name: 'dsh-text-color'
